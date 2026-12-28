@@ -1,0 +1,1160 @@
+# PROMPT MAESTRO — LILI: MI VIDA, MIS AVENTURAS
+
+## 1. INSTRUCCIONES GENERALES DEL PROYECTO
+
+Quiero desarrollar un videojuego de simulación de vida en 3D, exploración libre, interacción social y personalización, cuyo nombre oficial será:
+
+**LILI: MI VIDA, MIS AVENTURAS**
+
+El nombre del videojuego debe mantenerse exactamente así. No debes cambiarlo aunque la protagonista haya sido sustituida.
+
+Quiero desarrollar este proyecto utilizando **Google AI Studio**, con una arquitectura web basada en:
+
+- HTML para la estructura.
+- CSS para la interfaz y los estilos.
+- JavaScript para la lógica del videojuego.
+- Three.js como biblioteca de renderizado 3D.
+- Otras bibliotecas o herramientas compatibles únicamente cuando sean necesarias y estén justificadas.
+
+No utilizar Unity. La decisión de trabajar con Unity ha sido descartada.
+
+Google AI Studio será el entorno de desarrollo asistido por inteligencia artificial. Three.js será la biblioteca encargada de representar los escenarios, personajes, iluminación, cámaras y elementos tridimensionales.
+
+El objetivo es crear un videojuego funcional, ampliable y con una arquitectura organizada. No quiero solamente una demostración visual, una maqueta o una interfaz que parezca un videojuego, sino un proyecto que pueda desarrollarse progresivamente hasta convertirse en una experiencia jugable completa.
+
+### Instrucciones importantes para el desarrollo
+
+1. Antes de modificar código, analiza la estructura existente del proyecto.
+2. No elimines funcionalidades que ya estén implementadas sin justificarlo.
+3. No cambies decisiones confirmadas por iniciativa propia.
+4. No inventes características y las presentes como decisiones aprobadas.
+5. Si una característica no está definida, identifícala como pendiente y propón una solución.
+6. Explica los cambios técnicos con un lenguaje sencillo, porque tengo conocimientos limitados de programación.
+7. Divide el desarrollo en etapas pequeñas y verificables.
+8. Genera el código necesario y explica dónde debe colocarse.
+9. Comprueba que las nuevas funcionalidades no rompan las anteriores.
+10. Prioriza el rendimiento, la estabilidad, la organización del código y la posibilidad de ampliar el videojuego.
+
+---
+
+# 2. IDENTIDAD Y PROTAGONISTA
+
+## Nombre del videojuego
+
+**LILI: MI VIDA, MIS AVENTURAS**
+
+El nombre es definitivo y no debe modificarse.
+
+## Protagonista: SUZU
+
+La protagonista oficial será **Suzu**.
+
+Suzu sustituye definitivamente a Lili como protagonista. Lili deja de ser la protagonista del videojuego.
+
+Es importante distinguir entre el nombre del juego y el personaje protagonista: aunque el videojuego conserve el nombre LILI: MI VIDA, MIS AVENTURAS, la protagonista será Suzu.
+
+### Diseño visual de Suzu
+
+- Suzu debe contar con un diseño visual propio y definitivo.
+- No reutilices automáticamente el diseño anterior de Lili.
+- La referencia visual antigua de Lili debe conservarse únicamente como referencia histórica.
+- El diseño definitivo de Suzu deberá establecerse mediante una referencia visual propia.
+- No inventes características físicas definitivas que contradigan la futura referencia de Suzu.
+
+El personaje deberá contar con un modelo 3D de cuerpo completo, proporciones coherentes, expresiones faciales, vestimenta y animaciones.
+
+## Personajes cercanos
+
+- **Sakura:** mejor amiga de Suzu.
+- **Yuna:** amiga de Suzu.
+
+Estas relaciones son definitivas.
+
+## Nombres de otros personajes
+
+Los personajes secundarios y NPC deberán tener nombres de inspiración japonesa.
+
+Para algunos personajes masculinos, se pueden utilizar nombres japoneses o adaptaciones inspiradas en los siguientes nombres:
+
+- Jhulior.
+- Josue.
+- Jaycob.
+- Anthonio.
+- Santiago.
+
+No es necesario que todos los nombres sean traducciones literales. Se busca que tengan una adaptación natural al estilo del universo del juego.
+
+**Cantidad objetivo: 60 NPC.**
+
+---
+
+# 3. CONCEPTO Y ESTILO DE JUEGO
+
+El videojuego será un simulador de vida en tercera persona, con exploración libre y numerosas posibilidades de interacción.
+
+La experiencia debe permitir que el jugador construya su propia rutina y desarrolle relaciones con los personajes del mundo.
+
+No quiero una historia obligatoria que limite la exploración ni un sistema tradicional de victoria o derrota.
+
+### Actividades principales
+
+- Explorar libremente la ciudad.
+- Caminar por calles, parques y establecimientos.
+- Entrar en edificios.
+- Interactuar con personajes.
+- Hacer amistades.
+- Tener mejores amigos.
+- Desarrollar enamoramientos inocentes.
+- Tener citas.
+- Experimentar rivalidades y conflictos.
+- Resolver malentendidos y reconciliarse.
+- Asistir a clases voluntariamente.
+- Trabajar.
+- Comprar ropa, alimentos y objetos.
+- Adquirir una vivienda.
+- Decorar y personalizar el hogar.
+- Utilizar un teléfono móvil.
+- Participar en eventos y festividades.
+- Realizar actividades cotidianas.
+
+El jugador debe tener libertad para decidir cómo vivir dentro del mundo.
+
+### Referencias de inspiración
+
+**Yandere Simulator**
+
+Utilizar únicamente como referencia para:
+
+- Cámara en tercera persona.
+- Perspectiva y visualización del personaje.
+- Arquitectura escolar.
+- Distribución general de algunos espacios escolares.
+- Sensación de exploración en un entorno 3D.
+
+No copiar personajes, identidad visual, historia ni mecánicas de asesinato.
+
+**Kimi ni Todoke**
+
+Utilizar como referencia para:
+
+- Amistades.
+- Relaciones sociales.
+- Enamoramientos inocentes.
+- Timidez.
+- Rivalidades.
+- Malentendidos.
+- Conflictos y reconciliaciones.
+- Desarrollo emocional de los personajes.
+
+**Toca Boca World**
+
+Utilizar como referencia para:
+
+- Libertad de exploración.
+- Interacción con objetos.
+- Personalización de espacios.
+- Establecimientos y actividades.
+- Sensación de libertad en la experiencia de juego.
+
+No copiar personajes, gráficos ni elementos protegidos.
+
+El resultado debe tener una identidad original.
+
+---
+
+# 4. MAPA GENERAL: HANAMORI
+
+La ciudad se llamará **Hanamori**.
+
+## Dimensiones definitivas
+
+El mapa exterior completo tendrá aproximadamente:
+
+- Largo: 105 metros.
+- Ancho: 68 metros.
+- Superficie total: 7,140 m².
+
+Estas dimensiones representan la totalidad del terreno exterior jugable, no una zona individual.
+
+La superficie equivale aproximadamente a la de una cancha de fútbol profesional.
+
+**Es obligatorio respetar estas dimensiones.**
+
+No debes interpretar que cada zona dispone de 105 × 68 metros. Las seis zonas de la ciudad deben distribuirse dentro de este único terreno.
+
+Los interiores de los edificios pueden disponer de superficies adicionales distribuidas en varios pisos, pero no se debe ampliar el terreno exterior sin autorización.
+
+## Las seis zonas de Hanamori
+
+La ciudad tendrá seis zonas principales:
+
+### 1. Zona comercial
+
+Debe incluir:
+
+- Centro comercial.
+- Tiendas de ropa.
+- Tiendas de accesorios.
+- Supermercado o tiendas de alimentos.
+- Establecimientos comerciales adicionales.
+
+### 2. Zona residencial
+
+Debe incluir:
+
+- Departamentos.
+- Casas familiares.
+- Casas japonesas modernas.
+- Casas japonesas tradicionales.
+- Calles residenciales.
+- Espacios comunes.
+
+### 3. Zona escolar
+
+Debe incluir:
+
+- Institución educativa.
+- Aulas.
+- Pasillos.
+- Escaleras.
+- Patio.
+- Áreas de descanso.
+- Espacios para actividades extracurriculares.
+
+### 4. Zona ferroviaria
+
+Debe incluir:
+
+- Estación de tren.
+- Andenes.
+- Accesos.
+- Espacios de espera.
+- Elementos propios de una estación japonesa.
+
+### 5. Zona natural
+
+Debe incluir:
+
+- Parques.
+- Jardines.
+- Árboles.
+- Flores.
+- Áreas verdes.
+- Bancas.
+- Espacios de descanso.
+
+### 6. Zona de entretenimiento
+
+Debe incluir:
+
+- Cafeterías.
+- Restaurantes.
+- Cine.
+- Lugares de recreación.
+- Otros establecimientos de ocio.
+
+## Distribución del mapa
+
+Debes diseñar una distribución eficiente que permita incluir las seis zonas dentro de los 7,140 m².
+
+Considera:
+
+- Calles y conexiones peatonales.
+- Accesibilidad entre zonas.
+- Distribución de edificios.
+- Espacios verdes.
+- Áreas de circulación.
+- Entradas a los establecimientos.
+- Posibilidad de ampliar interiores mediante pisos adicionales.
+
+No construyas edificios excesivamente grandes que impidan incluir las demás zonas.
+
+Antes de implementar el mapa completo, presenta una propuesta de distribución y comprueba que sus dimensiones sean coherentes.
+
+---
+
+# 5. GRÁFICOS Y CÁMARA
+
+El videojuego debe tener un estilo tridimensional realista y cuidado.
+
+### Características visuales
+
+- Modelos 3D detallados.
+- Personajes de cuerpo completo.
+- Texturas de calidad.
+- Materiales coherentes.
+- Iluminación natural y artificial.
+- Sombras.
+- Reflejos cuando corresponda.
+- Vegetación.
+- Edificios con arquitectura completa.
+- Interiores decorados.
+- Animaciones fluidas.
+
+### Cámara
+
+La cámara principal será en tercera persona.
+
+Debe permitir:
+
+- Observar a Suzu desde atrás.
+- Girar alrededor del personaje.
+- Observar al personaje desde los laterales.
+- Controlar la orientación de la cámara.
+- Explorar el entorno sin utilizar una perspectiva cenital.
+
+No utilizar una cámara exclusivamente desde arriba.
+
+### Rendimiento
+
+El juego debe adaptarse a:
+
+- PC con Windows.
+- Portátiles.
+- Tablets.
+- Dispositivos Android.
+
+La calidad gráfica debe ajustarse a las capacidades del dispositivo.
+
+En equipos menos potentes, debe existir la posibilidad de reducir:
+
+- Sombras.
+- Distancia de renderizado.
+- Calidad de texturas.
+- Efectos visuales.
+- Cantidad de elementos renderizados simultáneamente.
+
+La optimización para Android es especialmente importante.
+
+---
+
+# 6. EDIFICIOS E INTERIORES
+
+Los edificios deben tener una arquitectura completa.
+
+No quiero construcciones que parezcan simples cajas vacías.
+
+Cada edificio debe contar, según corresponda, con:
+
+- Fachada.
+- Puertas.
+- Ventanas.
+- Paredes.
+- Techos.
+- Pisos.
+- Escaleras.
+- Iluminación.
+- Mobiliario.
+- Decoración.
+- Interiores funcionales.
+
+Los establecimientos deben permitir entrar y explorar cuando corresponda.
+
+Los interiores deben estar conectados de manera coherente con sus respectivas entradas exteriores.
+
+---
+
+# 7. PERSONAJES Y SISTEMA DE NPC
+
+El objetivo será contar con **60 NPC** en el mundo.
+
+Cada personaje deberá tener:
+
+- Nombre.
+- Apariencia.
+- Personalidad.
+- Historia o trasfondo.
+- Gustos.
+- Preferencias.
+- Rutinas.
+- Actividades.
+- Relaciones con otros personajes.
+- Relación con Suzu.
+- Diálogos.
+
+Los personajes no deben comportarse como figuras que simplemente caminan aleatoriamente por la ciudad.
+
+### Comportamientos deseados
+
+Los NPC podrán:
+
+- Caminar.
+- Sentarse.
+- Conversar.
+- Trabajar.
+- Comprar.
+- Comer.
+- Utilizar el teléfono.
+- Esperar el tren.
+- Pasear mascotas.
+- Visitar establecimientos.
+- Asistir a clases.
+- Descansar.
+- Participar en eventos.
+
+Sus acciones deberán depender de sus rutinas, personalidad, horarios y relaciones.
+
+### Inteligencia artificial y rendimiento
+
+Los 60 NPC deben poder existir como personajes del mundo, pero no es necesario que todos se encuentren renderizados y ejecutando una simulación completa simultáneamente.
+
+Diseña un sistema eficiente que permita:
+
+- Activar simulaciones detalladas cerca del jugador.
+- Reducir cálculos de NPC lejanos.
+- Mantener sus rutinas y estados.
+- Recuperar sus actividades cuando el jugador regrese a una zona.
+- Evitar sobrecargar el dispositivo.
+
+### Memoria y relaciones
+
+Los personajes deberían recordar decisiones importantes del jugador.
+
+Por ejemplo:
+
+- Si Suzu los ayudó.
+- Si tuvo una discusión con ellos.
+- Si desarrollaron una amistad.
+- Si fueron rechazados.
+- Si tuvieron una cita.
+- Si se reconciliaron.
+
+El sistema deberá guardar las relaciones y los acontecimientos importantes.
+
+---
+
+# 8. ESCUELA
+
+La escuela será una de las zonas principales de Hanamori.
+
+Su arquitectura estará inspirada en la distribución general de la escuela de Yandere Simulator, pero con mejores acabados, iluminación y calidad visual.
+
+No debe convertirse en una escuela futurista ni perder la esencia de una institución educativa japonesa.
+
+## Colores confirmados
+
+- **Piso:** amarillo suave, similar al color amarillo plátano pálido.
+- **Paredes:** rosa pastel muy claro.
+- **Carpetas y escritorios:** marrón claro natural.
+
+Estos colores deben mantenerse como referencia para el diseño escolar.
+
+## Horario
+
+Horario escolar confirmado:
+
+**7:00 a. m. – 3:00 p. m.**
+
+La asistencia será opcional. El jugador no estará obligado a asistir todos los días.
+
+## Actividades escolares
+
+Se desea implementar:
+
+- Clases.
+- Recreos.
+- Profesores.
+- Compañeros.
+- Tareas.
+- Exámenes.
+- Clubes.
+- Festivales escolares.
+- Excursiones.
+- Actividades extracurriculares.
+
+Los horarios de las asignaturas, duración de clases, sistema de notas, minijuegos y consecuencias de las ausencias todavía deben diseñarse.
+
+No establezcas esos valores como definitivos sin presentarme primero una propuesta.
+
+---
+
+# 9. VIVIENDAS Y PERSONALIZACIÓN
+
+El jugador podrá visitar viviendas antes de comprarlas.
+
+No quiero que el sistema consista en construir una casa desde cero.
+
+## Tipos de viviendas
+
+Se contemplan:
+
+- Departamentos pequeños.
+- Casas familiares.
+- Casas japonesas modernas.
+- Casas japonesas tradicionales.
+
+Los precios y la cantidad de viviendas disponibles quedan pendientes de definición.
+
+## Compra
+
+El jugador podrá:
+
+- Visitar viviendas.
+- Explorar sus interiores.
+- Revisar sus características.
+- Decidir si desea comprarlas.
+- Convertir una vivienda adquirida en su hogar.
+
+## Decoración
+
+Una vez adquirida, podrá personalizar su interior.
+
+Objetos contemplados:
+
+- Camas.
+- Sillas.
+- Mesas.
+- Sofás.
+- Armarios.
+- Plantas.
+- Cuadros.
+- Cortinas.
+- Alfombras.
+- Otros elementos decorativos.
+
+Se desea permitir:
+
+- Mover muebles.
+- Rotar objetos.
+- Cambiar la distribución.
+- Modificar paredes.
+- Modificar pisos.
+- Personalizar habitaciones.
+
+El sistema debe guardar los cambios realizados.
+
+---
+
+# 10. ECONOMÍA Y MONEDA
+
+La moneda oficial será **Zune**.
+
+Los precios y salarios deberán tener cierta variabilidad.
+
+No quiero que todos los productos tengan precios elevados.
+
+Debe existir una diferencia razonable entre:
+
+- Productos económicos.
+- Productos de precio intermedio.
+- Productos exclusivos.
+- Productos de lujo.
+
+Las tiendas exclusivas podrán vender artículos más caros, especialmente accesorios y objetos especiales.
+
+Sin embargo, también deben existir productos asequibles.
+
+### Economía pendiente de diseño
+
+Todavía se deben definir:
+
+- Trabajos disponibles.
+- Salarios.
+- Precios de viviendas.
+- Costos de productos.
+- Gastos cotidianos.
+- Progresión económica.
+- Recompensas.
+- Posibles ahorros.
+
+Primero presenta una propuesta equilibrada antes de fijar los valores definitivos.
+
+---
+
+# 11. SISTEMA DE RELACIONES
+
+Las relaciones entre Suzu y los NPC serán dinámicas.
+
+Se contemplan:
+
+- Conocidos.
+- Amistades.
+- Mejores amigos.
+- Enamoramientos inocentes.
+- Citas.
+- Rivalidades.
+- Conflictos.
+- Malentendidos.
+- Reconciliaciones.
+
+Las relaciones deberán depender de las decisiones del jugador y de las personalidades de los NPC.
+
+### Ejemplos de interacciones
+
+- Saludar.
+- Conversar.
+- Conocerse.
+- Hacer preguntas.
+- Compartir actividades.
+- Invitar a salir.
+- Aceptar o rechazar invitaciones.
+- Discutir.
+- Pedir disculpas.
+- Reconciliarse.
+
+Los personajes deben reaccionar de manera diferente según su personalidad.
+
+No todos deben aceptar las mismas interacciones ni desarrollar relaciones a la misma velocidad.
+
+Se desea un sistema de valores internos para representar amistad, confianza, afinidad y otros aspectos, pero las cifras y fórmulas todavía deben definirse.
+
+La aleatoriedad debe ser coherente y no producir comportamientos absurdos.
+
+---
+
+# 12. TELÉFONO MÓVIL
+
+Suzu contará con un teléfono inteligente.
+
+## Diseño
+
+- Teléfono moderno.
+- Color rosa.
+- Inspiración estética general en los iPhone.
+- Interfaz sencilla y atractiva.
+
+No se debe copiar exactamente una interfaz comercial protegida.
+
+## Funciones contempladas
+
+- Reloj.
+- Cámara.
+- Tomar fotografías.
+- Galería.
+- Visualizar fotografías.
+- Aplicaciones sencillas.
+
+Se ha mencionado YouTube como posible referencia o función, pero su conexión real todavía no está confirmada.
+
+No implementes integraciones externas que requieran cuentas, permisos o servicios sin explicarme primero sus implicaciones.
+
+El teléfono debe ser funcional, pero no excesivamente complejo.
+
+---
+
+# 13. TIEMPO Y CALENDARIO
+
+El videojuego tendrá un sistema de tiempo acelerado.
+
+## Duración del día
+
+**Un día completo dentro del juego equivale a 25 minutos reales.**
+
+Esta equivalencia está confirmada y no debe modificarse sin autorización.
+
+El sistema deberá representar:
+
+- Mañana.
+- Mediodía.
+- Tarde.
+- Noche.
+- Madrugada.
+
+El reloj debe afectar las actividades de los NPC, horarios escolares, apertura de establecimientos y eventos.
+
+## Calendario
+
+Se desea utilizar un calendario basado en el calendario de la vida real.
+
+El sistema debe considerar:
+
+- Días.
+- Semanas.
+- Meses.
+- Estaciones.
+- Festividades.
+
+Es necesario diseñar una solución técnica que permita combinar el calendario real con los días acelerados de 25 minutos.
+
+No elimines ninguna de estas dos decisiones. Propón una forma coherente de sincronizarlas y explícame sus consecuencias.
+
+---
+
+# 14. ESTACIONES Y CLIMA
+
+El mundo tendrá cuatro estaciones:
+
+- Primavera.
+- Verano.
+- Otoño.
+- Invierno.
+
+El clima podrá variar entre:
+
+- Soleado.
+- Nublado.
+- Lluvioso.
+- Nevado.
+
+Las condiciones meteorológicas deben influir en el aspecto del entorno y en las actividades de los personajes.
+
+## Diciembre e invierno
+
+Durante diciembre se desea:
+
+- Mayor cantidad de días nublados.
+- Temperaturas y ambiente visual más fríos.
+- Nevadas ocasionales.
+- Ropa de invierno.
+- Decoraciones navideñas.
+- Ambiente festivo.
+- Actividades especiales.
+
+El clima no debe ser completamente aleatorio: debe tener coherencia con la estación y el calendario.
+
+---
+
+# 15. EVENTOS Y FESTIVIDADES
+
+Se desea implementar eventos especiales relacionados con las estaciones y el calendario.
+
+### Eventos contemplados
+
+- Navidad.
+- Festivales culturales.
+- Festivales deportivos.
+- Paseos de primavera.
+- Fuegos artificiales de verano.
+- Citas.
+- Actividades escolares.
+- Celebraciones especiales.
+
+Los eventos deberán afectar la decoración, los NPC, los establecimientos y las actividades disponibles.
+
+La frecuencia y las fechas concretas de cada evento quedan pendientes de diseño.
+
+---
+
+# 16. SISTEMA DE GUARDADO
+
+El juego debe tener un sistema de persistencia.
+
+Quiero que exista **un único mundo persistente**, no universos independientes que se reinicien cada vez que se inicia una partida.
+
+Se desea guardar:
+
+- Posición y progreso del jugador.
+- Relaciones.
+- Amistades.
+- Acontecimientos importantes.
+- Vivienda adquirida.
+- Decoración.
+- Inventario, si se implementa.
+- Dinero.
+- Cambios realizados en el mundo.
+- Estado de las actividades relevantes.
+
+### Guardado
+
+Se recomienda evaluar:
+
+- Guardado automático.
+- Guardado manual.
+- Recuperación ante cierres inesperados.
+- Protección contra corrupción de datos.
+
+También se debe evaluar la mejor tecnología para almacenar los datos localmente y la posibilidad de sincronizarlos en la nube.
+
+No se debe borrar ni sobrescribir el progreso del jugador sin autorización.
+
+La cantidad de perfiles y espacios de guardado todavía está pendiente.
+
+---
+
+# 17. FUNCIONAMIENTO OFFLINE Y ONLINE
+
+El videojuego deberá contemplar funciones offline y online.
+
+Es importante distinguir:
+
+### Funciones offline
+
+Deben permitir jugar sin conexión cuando sea técnicamente posible.
+
+### Funciones online
+
+Podrán utilizar servicios que requieran conexión, siempre que sean necesarios y estén justificados.
+
+### Sincronización
+
+Se debe evaluar la sincronización de datos cuando el dispositivo vuelva a conectarse.
+
+La conexión online no significa que el juego deba ser multijugador.
+
+**El modo multijugador no está aprobado ni confirmado.** No lo implementes sin consultarme.
+
+Prioriza que el mundo y la partida puedan conservarse aunque el jugador pierda la conexión.
+
+---
+
+# 18. INTERFAZ Y CONTROLES
+
+La interfaz debe ser atractiva, moderna, intuitiva y coherente con la identidad visual del videojuego.
+
+Debe adaptarse a PC, portátiles, tablets y dispositivos Android.
+
+## Interfaces contempladas
+
+- Menú principal.
+- Menú de pausa.
+- Configuración.
+- Interfaz de exploración.
+- Indicadores de interacción.
+- Teléfono móvil.
+- Pantalla de guardado.
+- Opciones de accesibilidad.
+- Inventario, sujeto a la definición final de sus funciones.
+
+No sobrecargues la pantalla con demasiados elementos.
+
+## Controles de PC
+
+- Movimiento mediante teclado.
+- Cámara mediante ratón.
+- Tecla E para interactuar.
+- Otros controles según las necesidades del juego.
+
+## Controles móviles
+
+- Joystick virtual.
+- Botones táctiles.
+- Botón de interacción.
+- Control de cámara táctil.
+- Interfaces adaptadas a pantallas pequeñas.
+
+Los controles deben ser cómodos y no cubrir innecesariamente la vista del escenario.
+
+---
+
+# 19. MÚSICA Y SONIDO
+
+El juego debe contar con música ambiental y efectos de sonido.
+
+## Referencias musicales
+
+Me gustan los siguientes grupos y artistas:
+
+- BTS.
+- ILLIT.
+- NewJeans.
+- IVE.
+- Hearts2Hearts.
+
+Estas referencias representan el ambiente musical que me gustaría conseguir: pop y K-pop moderno, juvenil y agradable.
+
+No se deben copiar grabaciones, melodías ni canciones comerciales sin las licencias correspondientes.
+
+Se recomienda utilizar música original o música debidamente licenciada que tenga una atmósfera similar.
+
+## Sonidos ambientales
+
+Considerar:
+
+- Calles.
+- Pasos.
+- Aulas.
+- Conversaciones.
+- Trenes.
+- Establecimientos.
+- Parques.
+- Lluvia.
+- Viento.
+- Sonidos de interacción.
+
+El audio debe complementar la inmersión sin resultar molesto.
+
+---
+
+# 20. OPTIMIZACIÓN Y ARQUITECTURA TÉCNICA
+
+El proyecto debe organizarse para facilitar su mantenimiento y ampliación.
+
+No quiero un único archivo gigantesco que contenga todo el videojuego.
+
+Se recomienda separar los sistemas:
+
+- Motor y escena 3D.
+- Personaje jugador.
+- Cámara.
+- Controles.
+- Mapa.
+- Edificios.
+- Interiores.
+- NPC.
+- Inteligencia artificial.
+- Relaciones.
+- Economía.
+- Viviendas.
+- Interfaz.
+- Teléfono.
+- Calendario.
+- Clima.
+- Eventos.
+- Guardado.
+- Audio.
+
+### Rendimiento
+
+Considera:
+
+- Carga progresiva de recursos.
+- Optimización de modelos.
+- Gestión de memoria.
+- Reducción de cálculos innecesarios.
+- Activación selectiva de NPC.
+- Distancia de renderizado.
+- Gestión de sombras.
+- Optimización para dispositivos móviles.
+
+La arquitectura debe permitir incorporar contenido nuevo sin tener que reconstruir todo el proyecto.
+
+### Instalación y distribución
+
+Se puede evaluar una aplicación web progresiva (PWA) para facilitar la instalación y el funcionamiento offline.
+
+No des por hecho que todas las funciones offline estarán disponibles automáticamente. Evalúa qué recursos y datos deben almacenarse localmente.
+
+Explica las dependencias y los requisitos técnicos antes de solicitar instalaciones adicionales.
+
+---
+
+# 21. CARACTERÍSTICAS Y CONTENIDOS EXPRESAMENTE DESCARTADOS
+
+Los siguientes elementos están descartados:
+
+- Asesinatos.
+- Matar personajes.
+- Mecánicas de eliminación.
+- Misiones criminales.
+- Sabotajes.
+- Investigaciones criminales.
+- Reuniones o votaciones relacionadas con asesinatos.
+- Sistemas de violencia inspirados en Yandere Simulator.
+- Copiar personajes de otros videojuegos.
+- Copiar la identidad de otros videojuegos.
+- Estilo pixel art.
+- Juego 2D.
+- Cámara exclusivamente cenital.
+- Escuela futurista.
+- Casas construidas desde cero por el jugador.
+- Edificios que sean simples cajas vacías sin arquitectura.
+- Utilizar automáticamente el antiguo diseño de Lili para Suzu.
+- Utilizar Unity como entorno de desarrollo.
+
+Estas decisiones no deben modificarse ni reincorporarse sin que yo lo solicite expresamente.
+
+---
+
+# 22. ESTADO DE LAS DECISIONES
+
+Para evitar confusiones, clasifica el desarrollo de la siguiente manera:
+
+## A. CONFIRMADO
+
+Son decisiones que ya he aprobado y que deben respetarse:
+
+1. Nombre del juego: LILI: MI VIDA, MIS AVENTURAS.
+2. Protagonista: Suzu.
+3. Suzu sustituye a Lili.
+4. Sakura es la mejor amiga de Suzu.
+5. Yuna es amiga de Suzu.
+6. Objetivo de 60 NPC.
+7. Inspiración de nombres japoneses para personajes.
+8. Mapa exterior total de 105 × 68 metros.
+9. Superficie exterior total de 7,140 m².
+10. Las seis zonas deben caber dentro del mapa completo.
+11. Desarrollo mediante Google AI Studio.
+12. Uso propuesto de Three.js para los gráficos 3D.
+13. No utilizar Unity.
+14. Juego 3D con cámara en tercera persona.
+15. Exploración libre y simulación de vida.
+16. Escuela inspirada arquitectónicamente en Yandere Simulator.
+17. Colores escolares: piso amarillo plátano pálido, paredes rosa pastel muy claro y mobiliario marrón claro.
+18. Horario escolar de 7:00 a. m. a 3:00 p. m.
+19. Asistencia escolar opcional.
+20. Viviendas prediseñadas que se puedan visitar y comprar.
+21. Personalización de interiores.
+22. Moneda llamada Zune.
+23. Relaciones sociales dinámicas.
+24. Teléfono móvil rosa.
+25. Un día del juego equivale a 25 minutos reales.
+26. Cuatro estaciones y cambios climáticos.
+27. Diciembre con ambiente invernal y navideño.
+28. Eventos estacionales y escolares.
+29. Un único mundo persistente.
+30. Guardado de progreso.
+31. Compatibilidad deseada con PC, portátiles, tablets y Android.
+32. Funcionamiento offline y online.
+33. No se ha aprobado el multijugador.
+34. Referencias musicales indicadas.
+35. No incorporar asesinatos ni mecánicas criminales.
+
+## B. PROPUESTO, PERO SUJETO A APROBACIÓN
+
+Son soluciones que pueden ser convenientes, pero no deben considerarse definitivas hasta que yo las apruebe:
+
+- Uso de una PWA.
+- Sistema de simulación por proximidad para los NPC.
+- Guardado automático y manual.
+- Sincronización en la nube.
+- Sistema de memoria de los NPC.
+- Optimización mediante carga progresiva.
+- Sistema de niveles de calidad gráfica.
+- Arquitectura modular del proyecto.
+- Música original inspirada en el ambiente musical indicado.
+
+Puedes desarrollar propuestas técnicas y explicar sus ventajas y desventajas.
+
+## C. PENDIENTE DE DEFINICIÓN
+
+Todavía necesito revisar y aprobar:
+
+- Diseño visual definitivo de Suzu.
+- Apariencia de Sakura y Yuna.
+- Apariencia y perfiles de los otros NPC.
+- Distribución exacta de las seis zonas.
+- Plano detallado de Hanamori.
+- Dimensiones de edificios individuales.
+- Cantidad de viviendas.
+- Precios de viviendas.
+- Lista de trabajos.
+- Salarios.
+- Precios de productos.
+- Sistema económico completo.
+- Asignaturas escolares.
+- Duración de las clases.
+- Horarios detallados.
+- Sistema de notas y exámenes.
+- Clubes y actividades.
+- Fórmulas de amistad y afinidad.
+- Cantidad de perfiles de guardado.
+- Tecnología definitiva para persistencia.
+- Tecnología definitiva para sincronización online.
+- Aplicaciones del teléfono.
+- Integración real con YouTube.
+- Fechas de eventos.
+- Sistema de inventario.
+- Características de accesibilidad.
+- Detalles de los controles.
+- Música definitiva.
+- Posible multijugador.
+
+No tomes decisiones definitivas sobre estos aspectos sin consultarme.
+
+---
+
+# 23. METODOLOGÍA DE TRABAJO
+
+Quiero que actúes como asistente técnico y desarrollador del proyecto.
+
+Tengo conocimientos limitados de programación, así que necesito explicaciones sencillas y procedimientos paso a paso.
+
+No me entregues grandes cantidades de código sin explicar qué hacen ni dónde deben colocarse.
+
+Trabaja siguiendo este orden:
+
+### Fase 1. Análisis y planificación
+
+- Analiza los requisitos.
+- Identifica las dificultades técnicas.
+- Propón una arquitectura.
+- Identifica las dependencias.
+- Separa las funciones por módulos.
+- Señala las decisiones que necesitan aprobación.
+
+### Fase 2. Prototipo inicial
+
+Crear una primera versión funcional que incluya:
+
+- Escena 3D.
+- Terreno.
+- Cámara en tercera persona.
+- Personaje provisional.
+- Movimiento.
+- Controles de teclado.
+- Colisiones básicas.
+- Iluminación.
+- Interacción básica.
+
+El personaje provisional no debe considerarse el diseño definitivo de Suzu.
+
+### Fase 3. Construcción del mundo
+
+- Diseñar el terreno de Hanamori.
+- Distribuir las seis zonas.
+- Crear calles.
+- Crear edificios.
+- Incorporar interiores.
+- Incorporar vegetación y elementos ambientales.
+
+Respetar siempre las dimensiones exteriores confirmadas.
+
+### Fase 4. Personajes y NPC
+
+- Implementar a Suzu.
+- Incorporar personajes secundarios.
+- Desarrollar los 60 NPC.
+- Crear rutinas.
+- Implementar diálogos.
+- Implementar relaciones.
+
+### Fase 5. Sistemas de simulación
+
+- Escuela.
+- Economía.
+- Tiendas.
+- Viviendas.
+- Personalización.
+- Teléfono.
+- Calendario.
+- Clima.
+- Eventos.
+
+### Fase 6. Persistencia
+
+- Guardado.
+- Recuperación.
+- Relaciones.
+- Cambios del mundo.
+- Vivienda.
+- Progreso.
+
+### Fase 7. Optimización
+
+- Rendimiento en PC.
+- Rendimiento en Android.
+- Rendimiento en tablets.
+- Optimización gráfica.
+- Optimización de NPC.
+- Pruebas de estabilidad.
+
+### Fase 8. Pruebas y distribución
+
+- Probar cada funcionalidad.
+- Corregir errores.
+- Verificar compatibilidad.
+- Comprobar el guardado.
+- Comprobar el funcionamiento offline.
+- Preparar la instalación y distribución.
+
+No intentes desarrollar todo de una sola vez. Cada fase debe producir resultados funcionales y verificables.
+
+---
+
+# 24. INSTRUCCIÓN FINAL
+
+Antes de comenzar a programar, quiero que analices este documento completo.
+
+Primero debes entregarme:
+
+1. Un resumen de la arquitectura técnica recomendada.
+2. Una evaluación realista de la viabilidad del videojuego utilizando Google AI Studio y Three.js.
+3. Las principales limitaciones técnicas, especialmente por tratarse de un mundo 3D con 60 NPC y compatibilidad con Android.
+4. Una propuesta de organización de carpetas y archivos.
+5. Una propuesta de desarrollo por etapas.
+6. Una lista de decisiones pendientes que requieren mi aprobación.
+7. Una propuesta de distribución de las seis zonas dentro de los 105 × 68 metros.
+
+No empieces a cambiar o generar todo el proyecto sin haber presentado primero el análisis.
+
+**Regla principal: respeta las decisiones confirmadas, diferencia las propuestas de las decisiones definitivas y consulta antes de modificar cualquier característica importante del videojuego.**

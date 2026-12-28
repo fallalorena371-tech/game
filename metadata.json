@@ -1,0 +1,6 @@
+{
+  "name": "LILI: MI VIDA, MIS AVENTURAS",
+  "description": "Etapa 2: Mapa inicial 3D de Hanamori (105 × 68 m, 7,140 m²) con 6 zonas, paisaje exterior, Suzu provisional y controles en tercera persona con Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
